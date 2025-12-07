@@ -1,0 +1,64 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.log
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# ---- Streamlit ----
+.streamlit/
+
+# ---- Build Artifacts (VERY IMPORTANT) ----
+# These caused your GitHub 100MB error
+Project/dist/EnginePredictor.exe
+Project/build/EnginePredictor/EnginePredictor.pkg
+*.exe
+*.pkg
+*.msi
+*.whl
+
+# PyInstaller / auto-py-to-exe outputs
+*.spec
+
+# ---- Data Files ----
+*.csv
+*.xlsx
+*.xls
+*.json
+*.h5
+*.pickle
+*.joblib
+*.db
+
+# If you want to keep data files, remove above lines
+
+# ---- OS / Editor Files ----
+.DS_Store
+Thumbs.db
+*.tmp
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+*.iml
+
+# ---- Logs ----
+logs/
+*.log
+
+# ---- Cache ----
+.cache/
+.ipynb_checkpoints/
+
+# ---- Node / JS (if using frontend) ----
+node_modules/
+npm-debug.log
+yarn-error.log
+
